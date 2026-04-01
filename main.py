@@ -35,6 +35,7 @@ else:
     print("Saad osta iPhone 17 Pro ja sul jääb raha veel üle.") """
 
 
+
 #Sammulugeja
 
 goal = 10000
